@@ -1,4 +1,4 @@
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { defineSchema, format, formatValue, parse, type QueryNode } from './index';
 import { issues } from './test-utils/fixtures';
